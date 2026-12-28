@@ -24,7 +24,7 @@ Excel project analysing which customers buy bikes, based on income, commute dist
 - Pacific had the highest purchase rate (59%)
 
 ## Files
-- `bike_sales.xlsx`: data, pivot tables and dashboard
+- `bike sales.xlsx`: data, pivot tables and dashboard
 
 ## Credit
 Built by following Alex The Analyst's Excel tutorial.
