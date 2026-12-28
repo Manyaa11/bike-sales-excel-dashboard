@@ -1,6 +1,6 @@
 # Bike Sales Dashboard (Excel)
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard_excel.png)
 
 Excel project analysing which customers buy bikes, based on income, commute distance, age and region.
 
